@@ -71,51 +71,18 @@ header a {
     text-decoration: none;
 }
 
-.lista-categorias a:hover,
-.menu-categorias a:hover {
+.lista-categorias a:hover {
     background: #e9f0d7;
 }
 
-.tienda {
-    max-width: 1300px;
-    margin: 20px auto;
-    padding: 0 20px;
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
-}
-
-.menu-categorias {
-    width: 180px;
-    flex-shrink: 0;
-    position: sticky;
-    top: 10px;
-    background: white;
-    border: 1px solid #dddddd;
-}
-
-.menu-categorias h2 {
-    padding: 0 12px;
+.volver {
     font-size: 16px;
 }
 
-.menu-categorias a {
-    padding: 12px;
-    display: block;
-    color: #26372b;
-    text-decoration: none;
-}
-
 .catalogo {
-    flex: 1;
-    min-width: 0;
-    padding-bottom: 80px;
-}
-
-.aviso {
-    padding: 20px;
-    background: white;
-    text-align: center;
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 0 20px 80px;
 }
 
 .categoria {
@@ -128,21 +95,21 @@ header a {
 
 .productos {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 12px;
 }
 
 .productos article {
-    padding: 10px;
+    padding: 8px;
     background: white;
     border: 1px solid #dddddd;
 }
 
 .productos img {
     width: 100%;
-    height: 140px;
-    object-fit: contain;
-    background: #eeeeee;
+    height: 120px;
+    object-fit: cover;
+    background: transparent;
 }
 
 .productos h2 {
@@ -155,6 +122,19 @@ header a {
 
 .productos strong {
     color: #245c39;
+}
+
+.anadir {
+    width: 36px;
+    height: 36px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 50%;
+    background: #246037;
+    color: white;
+    font-size: 24px;
+    line-height: 1;
+    cursor: default;
 }
 
 .finalizar {
@@ -200,7 +180,7 @@ header a {
     }
 
     .productos {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
@@ -209,26 +189,16 @@ header a {
         grid-template-columns: 1fr;
     }
 
-    .tienda {
-        padding: 0 10px;
-        gap: 10px;
-    }
-
-    .menu-categorias {
-        width: 125px;
-    }
-
-    .menu-categorias a {
-        padding: 10px 7px;
-        font-size: 13px;
+    .catalogo {
+        padding: 0 10px 80px;
     }
 
     .productos {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .productos img {
-        height: 120px;
+        height: 95px;
     }
 
     .compra-completada main {
